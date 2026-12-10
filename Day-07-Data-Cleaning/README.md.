@@ -1,0 +1,20 @@
+# Day 7 - Data Cleaning and Data Preprocessing
+
+This folder contains my Day 7 data cleaning practice using Python and Pandas.
+
+## Topics Covered
+- Loading CSV Dataset
+- Exploring Dataset Information
+- Identifying Missing Values
+- Handling Missing Values
+- Mean, Median, and Mode Imputation
+- Detecting and Removing Duplicate Records
+- Correcting Data Types
+- Standardizing Text Categories
+- Removing Unnecessary Spaces
+- Converting Columns into Datetime Format
+- Extracting Year, Month, and Day
+- Comparing Data Before and After Cleaning
+- Handling Numerical and Categorical Missing Values
+- Verifying Cleaned Dataset
+- Saving Cleaned Dataset as CSV
