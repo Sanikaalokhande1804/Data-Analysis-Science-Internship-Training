@@ -1,0 +1,21 @@
+# Day 13 - Exploratory Data Analysis and Business Questions
+
+This folder contains my Day 13 EDA practice using Python.
+
+## Topics Covered
+- Loading Sales Dataset using Pandas
+- Exploring Dataset Structure
+- Checking Rows and Columns
+- Understanding Data Types
+- Identifying Missing Values
+- Defining Business Questions
+- GroupBy Operations
+- Sales Analysis by Product
+- Sales Analysis by City
+- Customer Segment Analysis
+- Monthly Sales Analysis
+- Sorting Sales Data
+- Bar Chart Visualization
+- Line Chart Visualization
+- Analyzing Business Insights
+- Business Questions
